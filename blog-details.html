@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+  <link href="assets/css/style.css" rel="stylesheet"></head>
+  <body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+    <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-inline-flex">
+      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="index.html" class="menu-link">Home</a></li>
+        <li><a href="about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Insight <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="blogs.html">Blog</a></li>
+            <li><a class="menu-link dropdown-item" href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </li>
+        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="./assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="index.html" class="menu-link active">Home</a></li>
+      <li><a href="about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="blogs.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <main>
+      <!-- hero  -->
+      <section class="service-details">
+        <div class="container pt-120 pb-120">
+          <div class="top-title">
+            <p class="fade_up_anim mb-3"><span class="text-primary fw-semibold">Insights</span> / SEO Tips &amp; Strategies</p>
+            <h2 data-delay=".2" class="title-anim display-3 mb-30 fw-bolder">How to Build a Strong SEO Strategy for Business Growth</h2>
+            <div data-delay=".4" class="fade_up_anim d-flex justify-content-center flex-wrap align-items-center gap-3">
+              <img src="./assets/images/blog-author.png" alt="" />
+              <span class="fs-5 fw-semibold text-black">Tushar Sutariya</span> | <span>January 20, 2026</span> |
+              <span class="badge rounded-pill bg-white px-3 py-2 text-black fw-normal border border-dark-subtle">3 Min Read</span>
+            </div>
+          </div>
+        </div>
+        <div class="container-big">
+          <div class="mb-60">
+            <img src="./assets/images/blog-details.png" class="w-100 img-fluid" alt="" />
+          </div>
+          <div class="container">
+            <h2 class="display-4 mb-30 fw-bold title-anim">Determine Your SEO Strategy</h2>
+            <p class="mb-3 mb-xl-4">
+              Search Engine Optimization (SEO) plays a crucial role in improving your website visibility on Google and driving organic traffic. A well-planned SEO strategy helps businesses rank higher in search results, attract targeted customers, and increase conversions.
+            </p>
+            <p class="mb-3 mb-xl-4">
+              As an SEO Expert, I focus on analyzing your business goals, identifying the right keywords, and optimizing your website structure to achieve better rankings. By implementing on-page SEO, technical SEO, and content optimization, you can build a strong foundation for long-term digital growth.
+            </p>
+            <p class="mb-60">
+              SEO is not just about ranking; it’s about delivering value to users and creating a seamless experience that keeps visitors engaged and converts them into customers.
+            </p>
+            <div class="quote mb-60">
+              <img src="./assets/images/quote.png" class="mb-3 mb-xl-4" alt="" />
+              <p class="text-black fs-5 fw-medium mb-30">
+                SEO requires continuous monitoring and optimization. Search engine algorithms are constantly evolving, and staying updated with the latest trends is essential for maintaining rankings. I use advanced tools and techniques to track performance, analyze competitors, and improve website visibility. With a data-driven approach, I help businesses achieve sustainable growth and long-term success in search engines.
+              </p>
+              <div class="d-flex align-items-center gap-3">
+                <h4 class="fs-4">Expert Insights by Tushar Sutariya</h4>
+                <div class="line"></div>
+              </div>
+            </div>
+            <h3 class="mb-4">Why SEO is Important for Your Business</h3>
+            <p class="mb-60">
+              A strong SEO strategy ensures your website appears in front of the right audience at the right time. With increasing competition in the digital space, businesses in India need to adopt effective SEO techniques to stay ahead. From improving website speed to optimizing mobile experience and creating high-quality content, every aspect of SEO contributes to better search engine rankings and user satisfaction.
+            </p>
+            <h3 class="mb-4">SEO Trends &amp; Market Insights</h3>
+            <ul class="list mb-60">
+              <li>Growth of Local SEO in India</li>
+              <li>Increasing Importance of Mobile Optimization</li>
+              <li>Rise of Voice Search &amp; AI in SEO</li>
+              <li>Content Marketing &amp; User Experience Trends</li>
+              <li>Google Algorithm Updates &amp; Ranking Factors</li>
+            </ul>
+            <p class="mb-60">
+              Understanding these trends helps businesses adapt their SEO strategies and stay competitive in the digital market.
+            </p>
+          </div>
+          <div class="row g-4 mb-60">
+            <div class="col-md-6">
+              <img src="./assets/images/blog-details-2.png" alt="" />
+            </div>
+            <div class="col-md-6">
+              <img src="./assets/images/blog-details-3.png" alt="" />
+            </div>
+          </div>
+          <div class="container pb-120">
+            <h3 class="mb-3 mb-xl-4">Conclusion</h3>
+            <div class="mb-60">
+              <p class="mb-3 mb-xl-4">
+                SEO is a powerful tool for business growth and online success. By implementing the right strategies, optimizing your website, and staying updated with industry trends, you can achieve higher rankings and consistent traffic.
+              </p>
+              <p>
+                If you want to grow your business online, investing in professional SEO services is the best decision. With the right approach, your website can become a strong source of leads and revenue.
+              </p>
+            </div>
+            <div class="tags-container flex-wrap gap-4 mb-60">
+              <div class="d-flex flex-wrap gap-4 align-items-center">
+                <h5>Tags:</h5>
+                <p>SEO, Digital Marketing, Business Growth</p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <h5>Share This:</h5>
+                <ul class="d-flex gap-3 social-links flex-row">
+                  <li>
+                    <a class="dark" href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                  </li>
+                  <li>
+                    <a class="dark" href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                  </li>
+                  <li>
+                    <a class="dark" href="#"><i class="ph ph-behance-logo"></i></a>
+                  </li>
+                  <li>
+                    <a class="dark" href="#"><i class="ph ph-dribbble-logo"></i></a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="comment-box">
+              <h2 class="mb-3 title-anim">Post a Comment</h2>
+              <p class="mb-30">Your email address will not be published. Required fields are marked *</p>
+              <form class="row g-4">
+                <div class="col-md-6">
+                  <input type="text" placeholder="Name" required />
+                </div>
+                <div class="col-md-6">
+                  <input type="email" placeholder="Email" required />
+                </div>
+                <div class="col-12">
+                  <textarea rows="4" placeholder="Your Comment..."></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary d-inline-flex align-items-center gap-2 text-white">Submit Comment <i class="ph-bold ph-arrow-up-right"></i></button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's grow your business with powerful SEO strategies
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+918780805275">+91 8780805275</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+        </div>
+      </div>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Twitter <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Facebook <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">LinkedIn <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Instagram <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year">2026</span> Tushar Sutariya. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="assets/js/app.js"></script></body>
+</html>

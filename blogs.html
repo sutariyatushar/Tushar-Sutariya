@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+  <link href="assets/css/style.css" rel="stylesheet"></head>
+  <body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+    <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-inline-flex">
+      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="index.html" class="menu-link">Home</a></li>
+        <li><a href="about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Insight <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="blogs.html">Blog</a></li>
+            <li><a class="menu-link dropdown-item" href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </li>
+        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="./assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="index.html" class="menu-link active">Home</a></li>
+      <li><a href="about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="blogs.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <main>
+      <!-- hero  -->
+      <section class="hero pt-120 pb-120">
+        <div class="hero-inner d-block">
+          <div class="container">
+            <div class="text-center">
+              <h1 class="fade_up_anim display-1 hero-name">
+                <span class="first">Best SEO</span>
+                <span class="last">Blogs</span> <br />
+              </h1>
+            </div>
+            <div class="max-w-620 text-center">
+              <p data-delay=".2" class="fade_up_anim fw-medium fs-5 mb-3">Explore the latest SEO tips, digital marketing strategies, and search engine updates to grow your business online.</p>
+              <p class="fade_up_anim fw-medium fs-5">Get insights into the world of SEO and digital marketing, where data-driven strategies meet real business growth. Stay updated with the latest trends, Google algorithm updates, and proven techniques to improve your website ranking and traffic.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog section -->
+      <section class="blogs pb-120">
+        <div class="container">
+          <div class="d-flex justify-content-between align-content-center gap-3 flex-wrap pb-60 mb-60 border-bottom border-black">
+            <p class="fw-semibold text-uppercase">(Blogs &amp; resources)</p>
+            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">SEO Insights</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Digital Marketing</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-disabled-tab" data-bs-toggle="pill" data-bs-target="#pills-disabled" type="button" role="tab" aria-controls="pills-disabled" aria-selected="false">Local SEO</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-google-tab" data-bs-toggle="pill" data-bs-target="#pills-google" type="button" role="tab" aria-controls="pills-google" aria-selected="false">Google Updates</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-content mb-60" id="pills-tabContent">
+            <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+              <div class="row gy-4">
+                <div class="col-md-6 col-xl-4">
+                  <div class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>SEO Tips</p>
+                        <p>—</p>
+                        <p>20 January 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">How to Rank Your Website on Google First Page</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-1.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Learn powerful SEO techniques to improve your website ranking, increase organic traffic, and grow your online business in India.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".2" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>Digital Marketing</p>
+                        <p>—</p>
+                        <p>22 January 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Complete Guide to Digital Marketing for Business Growth</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-2.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Discover how SEO, social media, and content marketing can help your business grow faster and reach the right audience.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".4" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>Local SEO</p>
+                        <p>—</p>
+                        <p>25 January 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">How to Rank Your Business on Google Maps (Local SEO Guide)</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-3.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Improve your local visibility in India using Google My Business optimization and local SEO strategies.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>SEO Strategy</p>
+                        <p>—</p>
+                        <p>28 January 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Advanced SEO Strategies for Long-Term Ranking</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-4.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Learn advanced SEO methods including technical SEO, backlink building, and content optimization.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".2" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>Google Updates</p>
+                        <p>—</p>
+                        <p>30 January 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Latest Google Algorithm Updates You Must Know</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-5.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Stay updated with the latest Google changes and learn how to adapt your SEO strategy for better rankings.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".4" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>Content Marketing</p>
+                        <p>—</p>
+                        <p>02 February 2026</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">SEO Content Writing Tips to Boost Website Traffic</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-6.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Create SEO-friendly content that ranks higher on search engines and attracts targeted users.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+              <div class="row gy-4 gy-xl-0">
+                <div class="col-md-6 col-xl-4">
+                  <div class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-3.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".2" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-4.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+              <div class="row gy-4 gy-xl-0">
+                <div class="col-md-6 col-xl-4">
+                  <div class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-1.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".2" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-2.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="pills-disabled" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">
+              <div class="row gy-4 gy-xl-0">
+                <div class="col-md-6 col-xl-4">
+                  <div class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-5.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                  <div data-delay=".2" class="fade_up_anim blog-card">
+                    <div class="inner">
+                      <div class="d-flex align-items-center gap-3 mb-30">
+                        <p>UI Design</p>
+                        <p>—</p>
+                        <p>22 June 2024</p>
+                      </div>
+                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
+                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                        <img src="./assets/images/blog-6.png" class="img-fluid w-100 rounded-3" alt="" />
+                      </a>
+                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
+                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- pagination -->
+          <div class="pagination">
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#"><i class="ph ph-caret-right"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's grow your business with powerful SEO strategies
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+918780805275">+91 8780805275</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+        </div>
+      </div>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Twitter <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Facebook <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">LinkedIn <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Instagram <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year">2026</span> Tushar Sutariya. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="assets/js/app.js"></script></body>
+</html>

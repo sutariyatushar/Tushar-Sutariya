@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+  <link href="assets/css/style.css" rel="stylesheet"></head>
+  <body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+    <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-inline-flex">
+      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="index.html" class="menu-link">Home</a></li>
+        <li><a href="about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Insight <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="blogs.html">Blog</a></li>
+            <li><a class="menu-link dropdown-item" href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </li>
+        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="./assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="index.html" class="menu-link active">Home</a></li>
+      <li><a href="about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="blogs.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <main>
+      <!-- hero  -->
+      <section class="hero pt-120 pb-120">
+        <div class="hero-inner d-block">
+          <div class="container">
+            <div class="text-center">
+              <h1 class="fade_up_anim display-1 hero-name">
+                <span class="first">Contact</span>
+                <span class="last">Me</span> <br />
+              </h1>
+            </div>
+            <div class="max-w-620 text-center pb-120">
+              <p data-delay=".2" class="fade_up_anim fw-medium fs-5">Let’s work together to grow your business with powerful SEO and digital marketing strategies. Get in touch today!</p>
+            </div>
+            <div class="row g-4 pb-120">
+              <div class="col-md-6 col-xl-3">
+                <div class="fade_up_anim contact-card">
+                  <p class="mb-2">Contact</p>
+                  <a class="h5" href="tel:+918780805275">+91 8780805275</a>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div data-delay=".2" class="fade_up_anim contact-card">
+                  <p class="mb-2">Email</p>
+                  <a class="h5" href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div data-delay=".4" class="fade_up_anim contact-card">
+                  <p class="mb-2">Address</p>
+                  <span class="h5 d-block">Gujarat, India</span>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div data-delay=".6" class="fade_up_anim contact-card">
+                  <p class="mb-2">Follow</p>
+                  <span class="fs-6 d-block fw-normal text-muted">📍 Serving clients across India and worldwide with professional SEO services</span>
+                </div>
+              </div>
+            </div>
+            <div id="map"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- selected projects -->
+      <section class="projects pb-120">
+        <div class="swiper project-title mb-0 pb-120">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">Get In Touch-&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">Get In Touch-&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">Get In Touch-&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">Get In Touch-&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">Get In Touch-&nbsp;</h2>
+            </div>
+          </div>
+        </div>
+        <div class="container pt-120 border-black border-top">
+          <div class="row gy-4 align-items-center">
+            <div class="col-md-6">
+              <h4 class="mb-60 max-w-360">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reach out to me if you have a project idea, need SEO services, or want to improve your website ranking on Google. I’m here to help your business grow online.</h4>
+              <img src="./assets/images/contact.png" class="img-fluid" alt="" />
+            </div>
+            <div class="col-md-6">
+              <form id="contact-form" class="contact-form">
+                <input name="user_name" type="text" placeholder="name" required />
+                <input name="user_email" type="email" placeholder="Email" required />
+                <textarea name="message" id="message" placeholder="Message" required></textarea>
+                <button class="btn submit-btn btn-primary d-inline-flex align-items-center gap-2 text-white">Submit Comment <i class="ph-bold ph-arrow-up-right"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's grow your business with result-driven SEO strategies
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+918780805275">+91 8780805275</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+        </div>
+      </div>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Twitter <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Facebook <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">LinkedIn <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Instagram <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year">2026</span> Tushar Sutariya. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="assets/js/app.js"></script></body>
+</html>

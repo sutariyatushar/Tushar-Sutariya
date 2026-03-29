@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+	<link href="assets/css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+
+    <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-inline-flex">
+      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="index.html" class="menu-link">Home</a></li>
+        <li><a href="about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Insight <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="blogs.html">Blog</a></li>
+            <li><a class="menu-link dropdown-item" href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </li>
+        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="./assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="index.html" class="menu-link active">Home</a></li>
+      <li><a href="about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="blogs.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+    <main>
+      <!-- hero  -->
+      <section class="hero pt-120 pb-120">
+        <div class="hero-inner">
+          <div class="bar d-none d-md-flex flex-column justify-content-between gap-4">
+            <div class="d-flex flex-column align-items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" style="width: 22px" viewBox="0 0 256 256">
+                <rect width="256" height="256" fill="none" />
+                <circle cx="64" cy="48" r="16" />
+                <circle cx="128" cy="48" r="16" />
+                <circle cx="192" cy="48" r="16" />
+                <circle cx="64" cy="104" r="16" />
+                <circle cx="128" cy="104" r="16" />
+                <circle cx="192" cy="104" r="16" />
+                <circle cx="64" cy="160" r="16" />
+                <circle cx="128" cy="160" r="16" />
+                <circle cx="128" cy="216" r="16" />
+                <circle cx="192" cy="160" r="16" />
+              </svg>
+              <a href="tel:+918780805275" class="vertical-text fw-semibold">+91 8780805275</a>
+            </div>
+            <div class="d-flex flex-column align-items-center gap-3">
+              <p class="vertical-text fw-semibold text-uppercase">Scroll</p>
+              <img src="./assets/images/arrow.png" width="24" alt="" />
+            </div>
+          </div>
+          <div class="container flex-grow-1">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-6">
+                <h5 class="text-uppercase fade_up_anim">Hello, <span class="text-uppercase text-primary">my name is</span></h5>
+                <h1 data-delay="0.15" class="display-1 hero-name fade_up_anim"><span class="first">Tushar</span> <span class="last">Sutariya</span></h1>
+                <h3 data-delay="0.3" class="mb-3 fade_up_anim">Freelance SEO Expert &amp; Digital Marketer</h3>
+                <p data-delay="0.45" class="mb-3 mb-xl-4 pb-xl-3 fade_up_anim">I'm an SEO Expert &amp; Digital Marketer, and I'm very passionate and dedicated to my work. I have acquired the skills and knowledge necessary to improve your website ranking, drive organic traffic, and make your business grow successfully in search engines.</p>
+                <div data-delay=".6" class="d-flex flex-wrap align-items-center gap-4 fade_up_anim">
+                  <a href="contact-me.html" class="btn btn-primary text-white d-inline-flex">Hire Me Now</a>
+                  <div class="d-flex flex-wrap align-items-center gap-4">
+                    <div class="users-group">
+                      <img width="60" src="./assets/images/user-1.png" alt="" />
+                      <img width="60" src="./assets/images/user-2.png" alt="" />
+                      <img width="60" src="./assets/images/user-3.png" alt="" />
+                      <img width="60" src="./assets/images/user-4.png" alt="" />
+                      <span><i class="ph ph-arrow-right"></i></span>
+                    </div>
+                    <div class="ps-4">
+                      <h4 class="mb-1">10k+</h4>
+                      <p>Happy Clients &amp; Users</p>
+                    </div>
+                  </div>
+                </div>
+<!--                 <div class="info fade_up_anim">
+                  <div>
+                    <p class="mb-1">Born In</p>
+                    <h5>New York City</h5>
+                  </div>
+                  <div class="vr"></div>
+                  <div>
+                    <p class="mb-1">Experience</p>
+                    <h5>5+ Years</h5>
+                  </div>
+                  <div class="vr"></div>
+                  <div>
+                    <p class="mb-1">Date of Birth</p>
+                    <h5>21 June 1992</h5>
+                  </div>
+                </div> -->
+              </div>
+              <div class="col-lg-6">
+                <img src="./assets/images/hero.png" class="img-fluid fade_up_anim" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="bar d-none d-md-flex flex-column align-items-center justify-content-between gap-4">
+            <p class="vertical-text fw-semibold text-uppercase">Follow Me</p>
+            <img src="./assets/images/arrow.png" width="24" alt="" />
+            <ul class="social-links">
+              <li>
+                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="ph ph-behance-logo"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="ph ph-dribbble-logo"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- video intro -->
+      <section class="video-intro overflow-visible">
+        <div class="video-inner">
+          <div class="container">
+            <div class="intro-content">
+              <div class="fade_up_anim d-flex align-items-center gap-3 justify-content-center mb-4 mb-xl-5">
+                <img src="./assets/images/mark-enzo.png" width="80" height="80" class="img-fluid rounded-circle" alt="" />
+                <div class="intro-content-text">
+                  <h4 class="text-white mb-1">Tushar Sutariya</h4>
+                  <p>SEO Expert &amp; Digital Marketing Specialist</p>
+                </div>
+              </div>
+              <p data-delay=".1" class="fade_up_anim text-center about-me">I am an SEO Expert, specialising in improving website visibility, boosting search engine rankings, and creating data-driven digital marketing strategies. I help businesses build strong online presence and achieve long-term growth globally.</p>
+            </div>
+          </div>
+        </div>
+        <div class="watch-video">
+          <a href="https://www.youtube.com/watch?v=yCyE91-D-KI" class="img-wrapper video">
+            <img src="./assets/images/watch-video.png" alt="" />
+            <i class="ph-fill ph-play"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- digital experience -->
+      <section class="experience pb-120 pt-120 mt-xl-5">
+        <div class="container">
+          <h2 class="title-anim text-center mb-4 mb-xl-5 max-w-700">I deliver powerful SEO &amp; digital growth strategies for brands</h2>
+          <div class="card-container">
+            <div class="exp-card-wrapper">
+              <img src="./assets/images/shape-top.png" alt="" />
+              <div class="experience-card">
+                <h6 class="my-4">## 1 ##</h6>
+                <div class="card-inner">
+                  <div class="icon">
+                    <img src="./assets/images/figma.png" width="24" alt="" />
+                  </div>
+                  <p class="percent">95%</p>
+                </div>
+                <h6 class="my-4 d-none d-sm-block">SEO Optimization</h6>
+              </div>
+              <img src="./assets/images/shape-bottom.png" alt="" />
+            </div>
+            <div class="exp-card-wrapper">
+              <img src="./assets/images/shape-top.png" alt="" />
+              <div class="experience-card">
+                <h6 class="my-4">## 1 ##</h6>
+                <div class="card-inner">
+                  <div class="icon">
+                    <img src="./assets/images/xd.png" width="32" alt="" />
+                  </div>
+                  <p class="percent">90%</p>
+                </div>
+                <h6 class="my-4 d-none d-sm-block">Keyword Research</h6>
+              </div>
+              <img src="./assets/images/shape-bottom.png" alt="" />
+            </div>
+            <div class="exp-card-wrapper">
+              <img src="./assets/images/shape-top.png" alt="" />
+              <div class="experience-card">
+                <h6 class="my-4">## 1 ##</h6>
+                <div class="card-inner">
+                  <div class="icon">
+                    <img src="./assets/images/wordpress.png" width="32" alt="" />
+                  </div>
+                  <p class="percent">92%</p>
+                </div>
+                <h6 class="my-4 d-none d-sm-block">On-Page SEO</h6>
+              </div>
+              <img src="./assets/images/shape-bottom.png" alt="" />
+            </div>
+            <div class="exp-card-wrapper">
+              <img src="./assets/images/shape-top.png" alt="" />
+              <div class="experience-card">
+                <h6 class="my-4">## 1 ##</h6>
+                <div class="card-inner">
+                  <div class="icon">
+                    <img src="./assets/images/html.png" width="28" alt="" />
+                  </div>
+                  <p class="percent">88%</p>
+                </div>
+                <h6 class="my-4 d-none d-sm-block">Technical SEO</h6>
+              </div>
+              <img src="./assets/images/shape-bottom.png" alt="" />
+            </div>
+            <div class="exp-card-wrapper">
+              <img src="./assets/images/shape-top.png" alt="" />
+              <div class="experience-card">
+                <h6 class="my-4">## 1 ##</h6>
+                <div class="card-inner">
+                  <div class="icon">
+                    <img src="./assets/images/bootstrap.png" width="32" alt="" />
+                  </div>
+                  <p class="percent">85%</p>
+                </div>
+                <h6 class="my-4 d-none d-sm-block">Content Marketing</h6>
+              </div>
+              <img src="./assets/images/shape-bottom.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service section -->
+      <section class="service pt-120">
+        <div class="container-black cb-padd">
+          <div class="container overflow-hidden">
+            <div class="d-flex heading justify-content-between align-items-center gap-3">
+              <p class="text-uppercase text-white fw-semibold">(Service we offer)</p>
+              <a href="what-i-do.html" class="text-uppercase fw-semibold">Services all <i class="ph ph-arrow-right"></i></a>
+            </div>
+            <div class="service-container position-relative">
+              <img src="./assets/images/service-img.png" class="service-img d-none d-xl-block img-fluid" alt="" />
+              <div data-img="project-1" class="fade_up_anim service d-flex justify-content-between align-items-center">
+                <a href="service-details.html" class="service-left">
+                  <p class="text-white fs-5">I</p>
+                  <h2 class="text-white">Search Engine Optimization (SEO)</h2>
+                </a>
+                <button>
+                  <i class="ph ph-plus-circle"></i>
+                </button>
+              </div>
+              <div data-img="project-2" class="fade_up_anim service d-flex justify-content-between align-items-center">
+                <a href="service-details.html" class="service-left">
+                  <p class="text-white fs-5">II</p>
+                  <h2 class="text-white">Local SEO &amp; Google Ranking</h2>
+                </a>
+                <button>
+                  <i class="ph ph-plus-circle"></i>
+                </button>
+              </div>
+              <div data-img="project-3" class="fade_up_anim service d-flex justify-content-between align-items-center">
+                <a href="service-details.html" class="service-left">
+                  <p class="text-white fs-5">III</p>
+                  <h2 class="text-white">Digital Marketing Strategy</h2>
+                </a>
+                <button>
+                  <i class="ph ph-plus-circle"></i>
+                </button>
+              </div>
+              <div data-img="project-4" class="fade_up_anim service d-flex justify-content-between align-items-center">
+                <a href="service-details.html" class="service-left">
+                  <p class="text-white fs-5">IV</p>
+                  <h2 class="text-white">Website SEO Audit &amp; Optimization</h2>
+                </a>
+                <button>
+                  <i class="ph ph-plus-circle"></i>
+                </button>
+              </div>
+              <div data-img="project-5" class="fade_up_anim service d-flex justify-content-between align-items-center">
+                <a href="service-details.html" class="service-left">
+                  <p class="text-white fs-5">V</p>
+                  <h2 class="text-white">Content Marketing &amp; Link Building</h2>
+                </a>
+                <button>
+                  <i class="ph ph-plus-circle"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- selected projects -->
+      <section class="projects pt-120 pb-120">
+        <div class="swiper project-title">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">This is Tushar Sutariya -&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">I am a Professional SEO Expert -&nbsp;</h2>
+            </div>
+            <div class="swiper-slide">
+              <h2 class="project-name fw-bolder">I live in India -&nbsp;</h2>
+            </div>
+          </div>
+        </div>
+        <div class="container pt-120">
+          <div class="d-flex heading justify-content-between align-items-center gap-3">
+            <p class="text-uppercase fw-semibold text-black">(Selected Works)</p>
+            <a href="portfolio.html" class="text-uppercase fw-semibold">See All Projects <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="project-container">
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>01</p>
+                  <div class="line"></div>
+                  <p>2025</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-1.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">E-commerce SEO Growth</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Optimization</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>02</p>
+                  <div class="line"></div>
+                  <p>2025</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-2.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Local Business Ranking</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Google Maps</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>03</p>
+                  <div class="line"></div>
+                  <p>2024</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-3.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Website Traffic Boost Project</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Analytics</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>04</p>
+                  <div class="line"></div>
+                  <p>2024</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-4.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">On-Page SEO Optimization</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Technical</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>05</p>
+                  <div class="line"></div>
+                  <p>2023</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-5.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Keyword Ranking Project</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Research</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>06</p>
+                  <div class="line"></div>
+                  <p>2023</p>
+                </div>
+                <a href="portfolio-details.html" class="img-wrapper">
+                  <img src="./assets/images/project-6.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Full Website SEO Audit</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">SEO</a>
+                    <a href="#" class="tag">Strategy</a>
+                  </div>
+                  <a href="portfolio-details.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- experience -->
+      <section class="experience">
+        <div class="container-black">
+          <div class="container">
+            <img src="./assets/images/mark-enzo.png" class="fade_up_anim rounded-circle mx-auto mb-4" alt="" />
+            <p data-delay=".2" class="fade_up_anim text-center text-white fw-bolder fs-1 pb-120 exp-heading">Tushar Sutariya is one of the most dedicated SEO experts in the industry, the way he optimizes websites and delivers results is truly impressive.</p>
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-xl-5">
+                <img src="./assets/images/experience.png" class="img-fluid" alt="" />
+              </div>
+              <div class="col-lg-6 offset-xl-1" id="exp-accordion">
+                <div class="experience-item">
+                  <div data-bs-toggle="collapse" data-bs-target="#exp" class="top">
+                    <h4 class="text-white">My Experience</h4>
+                    <button class="bg-transparent fs-4 border-0 f-center text-white">
+                      <i class="ph ph-plus"></i>
+                      <i class="ph ph-minus"></i>
+                    </button>
+                  </div>
+                  <div id="exp" class="exp-body collapse show" data-bs-parent="#exp-accordion">
+                    <div class="single-experience">
+                      <div class="inner-card">
+                        <span>2022 - Present</span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2">SEO Expert &amp; Digital Marketer</h4>
+                          <p>(Freelance)</p>
+                        </div>
+                      </div>
+                      <div class="inner-card">
+                        <span>2020 - 2022</span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2">SEO Executive</h4>
+                          <p>(Digital Agency)</p>
+                        </div>
+                      </div>
+                      <div class="inner-card">
+                        <span>2019 - 2020</span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2">Junior SEO Analyst</h4>
+                          <p>(Startup Company)</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="experience-item">
+                  <div data-bs-toggle="collapse" data-bs-target="#edu" class="top collapsed">
+                    <h4 class="text-white">My Education</h4>
+                    <button class="bg-transparent fs-4 border-0 f-center text-white">
+                      <i class="ph ph-plus"></i>
+                      <i class="ph ph-minus"></i>
+                    </button>
+                  </div>
+                  <div id="edu" class="exp-body collapse" data-bs-parent="#exp-accordion">
+                    <div class="single-experience">
+                      <div class="inner-card">
+                        <span></span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2">Bachelor of Computer Applications (BCA)</h4>
+                          <p>(Specialization in IT &amp; Digital Technologies)</p>
+                        </div>
+                      </div>
+                      <!--<div class="inner-card">
+                        <span></span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2"></h4>
+                          <p></p>
+                        </div>
+                      </div>
+                      <div class="inner-card">
+                        <span></span>
+                        <div>
+                          <h4 class="text-white fw-bold mb-2"></h4>
+                          <p></p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- clients review -->
+      <section class="clients pt-120 pb-120">
+        <div class="container">
+          <h2 class="title-anim text-center mb-4 mb-xl-5 pb-3 display-3 fw-bolder">Our clients loved working with us, and we are confident you will too!</h2>
+          <div class="reviews" id="review-accordion">
+            <div class="apear-down review">
+              <span class="d-inline-block me-2 me-xxl-4">I</span>
+              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+                <img src="./assets/images/client-1.png" class="client-img flex-shrink-0" alt="" />
+                <div>
+                  <div id="client1" class="collapse show" data-bs-parent="#review-accordion">
+                    <div class="mb-4">
+                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
+                      <p class="fw-semibold h4">Working with Tushar Sutariya was a great experience. His SEO strategies helped our website rank on the first page of Google and significantly increased our organic traffic and leads.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 class="fw-bold mb-2">Rohit Sharma</h3>
+                    <p>Business Owner</p>
+                  </div>
+                </div>
+              </div>
+
+              <button class="bg-transparent border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client1">
+                <span class="close">Close</span>
+                <span class="read">Read Review</span>
+                <i class="ph ph-arrow-up"></i>
+              </button>
+            </div>
+            <div class="apear-down review">
+              <span class="d-inline-block me-2 me-xxl-4">I</span>
+              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+                <img src="./assets/images/client-2.png" class="client-img flex-shrink-0" alt="" />
+                <div>
+                  <div id="client2" class="collapse" data-bs-parent="#review-accordion">
+                    <div class="mb-4">
+                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
+                      <p class="fw-semibold h4">Professional, reliable, and result-oriented SEO expert. Highly recommended for anyone looking to grow their online business.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 class="fw-bold mb-2">Milan Patel</h3>
+                    <p></p>
+                  </div>
+                </div>
+              </div>
+
+              <button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client2">
+                <span class="close">Close</span>
+                <span class="read">Read Review</span>
+                <i class="ph ph-arrow-up"></i>
+              </button>
+            </div>
+            <div class="apear-down review">
+              <span class="d-inline-block me-2 me-xxl-4">I</span>
+              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+                <img src="./assets/images/client-3.png" class="client-img flex-shrink-0" alt="" />
+                <div>
+                  <div id="client3" class="collapse" data-bs-parent="#review-accordion">
+                    <div class="mb-4">
+                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
+                      <p class="fw-semibold h4">Excellent SEO knowledge and execution. Delivered outstanding results within a short time.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 class="fw-bold mb-2">Ayush Verma</h3>
+                    <p></p>
+                  </div>
+                </div>
+              </div>
+
+              <button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client3">
+                <span class="close">Close</span>
+                <span class="read">Read Review</span>
+                <i class="ph ph-arrow-up"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- global clients -->
+      <section class="global-client">
+        <div class="container-black">
+          <h3 class="text-center text-white mb-4 mb-xl-5 pb-1 pb-xl-3 title-anim">I've 500+ Clients &amp; Successfully Completed SEO Projects</h3>
+          <div class="brand-container">
+            <div class="container">
+              <div class="swiper brand-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-1.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-2.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-3.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-4.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-5.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-2.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="brand-logo">
+                      <img src="./assets/images/brand-3.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog section -->
+      <section class="blogs pt-120 pb-120">
+        <div class="container">
+          <h2 class="text-center display-3 fw-bolder mb-60 title-anim">Discover the latest SEO insights and digital marketing strategies</h2>
+          <div class="row gy-4">
+            <div class="col-md-6 col-xl-4">
+              <div class="blog-card fade_up_anim">
+                <div class="inner">
+                  <div class="d-flex align-items-center gap-3 mb-30">
+                    <p>SEO Tips</p>
+                    <p>—</p>
+                    <p>20 Jan 2026</p>
+                  </div>
+                  <h3 class="mb-30 fw-bolder h3">How to Rank Your Website on Google Fast</h3>
+                  <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                    <img src="./assets/images/blog-1.png" class="img-fluid w-100 rounded-3" alt="" />
+                  </a>
+                  <p class="mb-30">Learn proven SEO techniques to improve rankings and drive organic traffic.</p>
+                  <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+              <div data-delay=".2" class="blog-card fade_up_anim">
+                <div class="inner">
+                  <div class="d-flex align-items-center gap-3 mb-30">
+                    <p>SEO Strategy</p>
+                    <p>—</p>
+                    <p>22 Jan 2026</p>
+                  </div>
+                  <h3 class="mb-30 fw-bolder h3">Complete Guide to Local SEO in 2026</h3>
+                  <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                    <img src="./assets/images/blog-2.png" class="img-fluid w-100 rounded-3" alt="" />
+                  </a>
+                  <p class="mb-30">Boost your local business visibility with advanced local SEO strategies.</p>
+                  <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+              <div data-delay=".4" class="blog-card fade_up_anim">
+                <div class="inner">
+                  <div class="d-flex align-items-center gap-3 mb-30">
+                    <p>Digital Marketing</p>
+                    <p>—</p>
+                    <p>26 Jan 2026</p>
+                  </div>
+                  <h3 class="mb-30 fw-bolder h3">Best SEO Practices for Long-Term Growth</h3>
+                  <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
+                    <img src="./assets/images/blog-3.png" class="img-fluid w-100 rounded-3" alt="" />
+                  </a>
+                  <p class="mb-30">Discover effective SEO strategies to grow your business sustainably.</p>
+                  <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's grow your business together
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+918780805275">+91 8780805275</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:sutariyatushar41@gmail.com">sutariyatushar41@gmail.com</a>
+        </div>
+      </div>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Twitter <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Facebook <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">LinkedIn <i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Instagram <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year">2026</span> Tushar Sutariya. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="assets/js/app.js"></script></body>
+</html>

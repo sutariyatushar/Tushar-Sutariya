@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*?*
+Allow: /
+
+# Specific search engine crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# Sitemap configuration
+Sitemap: https://yourdomain.com/sitemap.xml
